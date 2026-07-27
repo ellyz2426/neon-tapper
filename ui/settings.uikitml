@@ -1,0 +1,32 @@
+<panel>
+  <style>
+    .root { flexDirection: column; alignItems: center; justifyContent: center; gap: "12"; padding: "24"; width: "420"; }
+    .title { fontSize: "28"; color: #00ffff; }
+    .label { fontSize: "14"; color: #88aaaa; }
+    .status { fontSize: "16"; color: #44ff88; }
+    .row { flexDirection: row; gap: "8"; alignItems: center; }
+    .btn { fontSize: "14"; padding: "8"; backgroundColor: #003344; borderRadius: "4"; width: "120"; alignItems: center; cursor: pointer; }
+    .btn:hover { backgroundColor: #005566; }
+    .back { fontSize: "16"; padding: "10"; backgroundColor: #003344; borderRadius: "6"; width: "160"; alignItems: center; cursor: pointer; marginTop: "8"; }
+    .back:hover { backgroundColor: #005566; }
+  </style>
+  <container class="root">
+    <text class="title">SETTINGS</text>
+    <container class="row">
+      <container class="btn" id="btn-sound"><text>SOUND</text></container>
+      <text class="status" id="sound-status">ON</text>
+    </container>
+    <container class="row">
+      <container class="btn" id="btn-music"><text>MUSIC</text></container>
+      <text class="status" id="music-status">ON</text>
+    </container>
+    <text class="label">DIFFICULTY</text>
+    <container class="row">
+      <container class="btn" id="btn-diff-easy"><text>EASY</text></container>
+      <container class="btn" id="btn-diff-normal"><text>NORMAL</text></container>
+      <container class="btn" id="btn-diff-hard"><text>HARD</text></container>
+    </container>
+    <text class="status" id="diff-status">NORMAL</text>
+    <container class="back" id="btn-back"><text>BACK</text></container>
+  </container>
+</panel>

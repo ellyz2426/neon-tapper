@@ -1,0 +1,24 @@
+<panel>
+  <style>
+    .root { flexDirection: column; alignItems: center; gap: "10"; padding: "20"; width: "460"; }
+    .title { fontSize: "24"; color: #00ffff; }
+    .info { fontSize: "13"; color: #aacccc; lineHeight: "18"; }
+    .key { fontSize: "14"; color: #44ff88; }
+    .back { fontSize: "16"; padding: "10"; backgroundColor: #003344; borderRadius: "6"; width: "160"; alignItems: center; cursor: pointer; marginTop: "8"; }
+    .back:hover { backgroundColor: #005566; }
+  </style>
+  <container class="root">
+    <text class="title">HOW TO PLAY</text>
+    <text class="info">Serve drinks to approaching patrons!</text>
+    <text class="key">W/S or Up/Down - Switch lanes</text>
+    <text class="key">Space/Enter - Serve drink</text>
+    <text class="key">Space/Enter - Catch returning mugs</text>
+    <text class="key">Space/Enter - Collect tips</text>
+    <text class="key">Esc/P - Pause</text>
+    <text class="info">VR: Thumbstick to switch, Trigger to serve</text>
+    <text class="info">Build combos by serving quickly!</text>
+    <text class="info">Catch mugs sliding back for bonus points!</text>
+    <text class="info">Grab golden tips before they vanish!</text>
+    <container class="back" id="btn-back"><text>BACK</text></container>
+  </container>
+</panel>

@@ -1,0 +1,34 @@
+<panel>
+  <style>
+    .root { flexDirection: column; alignItems: center; justifyContent: center; gap: "10"; padding: "20"; width: "480"; }
+    .title { fontSize: "36"; color: #00ffff; }
+    .sub { fontSize: "14"; color: #88aaaa; }
+    .section { fontSize: "11"; color: #558888; marginTop: "8"; }
+    .btn { fontSize: "18"; padding: "10"; backgroundColor: #003344; borderRadius: "6"; width: "260"; alignItems: center; cursor: pointer; }
+    .btn:hover { backgroundColor: #005566; }
+    .row { flexDirection: row; gap: "8"; }
+    .sb { fontSize: "14"; padding: "8"; backgroundColor: #002233; borderRadius: "4"; width: "120"; alignItems: center; cursor: pointer; }
+    .sb:hover { backgroundColor: #004455; }
+  </style>
+  <container class="root">
+    <text class="title">NEON TAPPER</text>
+    <text class="sub">Bartending Arcade</text>
+    <text class="section">SELECT MODE</text>
+    <container class="row">
+      <container class="sb" id="btn-classic"><text>CLASSIC</text></container>
+      <container class="sb" id="btn-speed"><text>SPEED</text></container>
+    </container>
+    <container class="row">
+      <container class="sb" id="btn-zen"><text>ZEN</text></container>
+      <container class="sb" id="btn-challenge"><text>CHALLENGE</text></container>
+    </container>
+    <container class="row">
+      <container class="sb" id="btn-tutorial"><text>HOW TO PLAY</text></container>
+      <container class="sb" id="btn-stats"><text>STATS</text></container>
+    </container>
+    <container class="row">
+      <container class="sb" id="btn-settings"><text>SETTINGS</text></container>
+      <container class="sb" id="btn-achievements"><text>TROPHIES</text></container>
+    </container>
+  </container>
+</panel>

@@ -1,0 +1,20 @@
+<panel>
+  <style>
+    .root { flexDirection: column; alignItems: center; gap: "10"; padding: "20"; width: "400"; }
+    .title { fontSize: "24"; color: #00ffff; }
+    .stat { fontSize: "16"; color: #aacccc; }
+    .back { fontSize: "16"; padding: "10"; backgroundColor: #003344; borderRadius: "6"; width: "160"; alignItems: center; cursor: pointer; marginTop: "8"; }
+    .back:hover { backgroundColor: #005566; }
+  </style>
+  <container class="root">
+    <text class="title">CAREER STATS</text>
+    <text class="stat" id="best-score">BEST SCORE: 0</text>
+    <text class="stat" id="total-games">TOTAL GAMES: 0</text>
+    <text class="stat" id="total-served">TOTAL SERVED: 0</text>
+    <text class="stat" id="total-mugs">MUGS CAUGHT: 0</text>
+    <text class="stat" id="total-tips">TIPS COLLECTED: 0</text>
+    <text class="stat" id="best-combo">BEST COMBO: x0</text>
+    <text class="stat" id="best-level">BEST LEVEL: 0</text>
+    <container class="back" id="btn-back"><text>BACK</text></container>
+  </container>
+</panel>

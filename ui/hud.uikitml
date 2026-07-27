@@ -1,0 +1,15 @@
+<panel>
+  <style>
+    .root { flexDirection: row; justifyContent: spaceBetween; alignItems: center; padding: "8"; width: "600"; }
+    .stat { fontSize: "16"; color: #00ffff; }
+    .combo { fontSize: "18"; color: #ffcc00; }
+    .mode { fontSize: "14"; color: #44ff88; }
+  </style>
+  <container class="root">
+    <text class="stat" id="score">SCORE: 0</text>
+    <text class="stat" id="level">LVL 1</text>
+    <text class="combo" id="combo"></text>
+    <text class="stat" id="lives">LIVES: ***</text>
+    <text class="mode" id="mode"></text>
+  </container>
+</panel>

@@ -1,0 +1,29 @@
+<panel>
+  <style>
+    .root { flexDirection: column; alignItems: center; gap: "8"; padding: "20"; width: "460"; }
+    .title { fontSize: "24"; color: #ffcc00; }
+    .row { flexDirection: row; gap: "4"; width: "400"; }
+    .name { fontSize: "14"; color: #00ffff; width: "200"; }
+    .desc { fontSize: "12"; color: #88aaaa; width: "200"; }
+    .nav { flexDirection: row; gap: "12"; marginTop: "8"; }
+    .btn { fontSize: "14"; padding: "6"; backgroundColor: #003344; borderRadius: "4"; width: "80"; alignItems: center; cursor: pointer; }
+    .btn:hover { backgroundColor: #005566; }
+    .page { fontSize: "13"; color: #558888; }
+    .back { fontSize: "16"; padding: "10"; backgroundColor: #003344; borderRadius: "6"; width: "160"; alignItems: center; cursor: pointer; marginTop: "8"; }
+    .back:hover { backgroundColor: #005566; }
+  </style>
+  <container class="root">
+    <text class="title">ACHIEVEMENTS</text>
+    <container class="row"><text class="name" id="ach-name-0"></text><text class="desc" id="ach-desc-0"></text></container>
+    <container class="row"><text class="name" id="ach-name-1"></text><text class="desc" id="ach-desc-1"></text></container>
+    <container class="row"><text class="name" id="ach-name-2"></text><text class="desc" id="ach-desc-2"></text></container>
+    <container class="row"><text class="name" id="ach-name-3"></text><text class="desc" id="ach-desc-3"></text></container>
+    <container class="row"><text class="name" id="ach-name-4"></text><text class="desc" id="ach-desc-4"></text></container>
+    <container class="nav">
+      <container class="btn" id="btn-prev"><text>PREV</text></container>
+      <text class="page" id="page-info">Page 1/4</text>
+      <container class="btn" id="btn-next"><text>NEXT</text></container>
+    </container>
+    <container class="back" id="btn-back"><text>BACK</text></container>
+  </container>
+</panel>

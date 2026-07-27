@@ -1,0 +1,13 @@
+<panel>
+  <style>
+    .root { flexDirection: column; alignItems: center; justifyContent: center; gap: "16"; padding: "24"; width: "380"; }
+    .title { fontSize: "28"; color: #00ffff; }
+    .btn { fontSize: "18"; padding: "12"; backgroundColor: #003344; borderRadius: "6"; width: "200"; alignItems: center; cursor: pointer; }
+    .btn:hover { backgroundColor: #005566; }
+  </style>
+  <container class="root">
+    <text class="title">PAUSED</text>
+    <container class="btn" id="btn-resume"><text>RESUME</text></container>
+    <container class="btn" id="btn-quit"><text>QUIT TO MENU</text></container>
+  </container>
+</panel>

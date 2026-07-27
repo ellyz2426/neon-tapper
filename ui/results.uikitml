@@ -1,0 +1,21 @@
+<panel>
+  <style>
+    .root { flexDirection: column; alignItems: center; justifyContent: center; gap: "12"; padding: "24"; width: "420"; }
+    .title { fontSize: "28"; color: #ff4488; }
+    .stat { fontSize: "18"; color: #00ffff; }
+    .row { flexDirection: row; gap: "12"; }
+    .btn { fontSize: "18"; padding: "12"; backgroundColor: #003344; borderRadius: "6"; width: "160"; alignItems: center; cursor: pointer; }
+    .btn:hover { backgroundColor: #005566; }
+  </style>
+  <container class="root">
+    <text class="title">GAME OVER</text>
+    <text class="stat" id="final-score">SCORE: 0</text>
+    <text class="stat" id="max-combo">MAX COMBO: x0</text>
+    <text class="stat" id="served">SERVED: 0</text>
+    <text class="stat" id="final-level">LEVEL: 1</text>
+    <container class="row">
+      <container class="btn" id="btn-retry"><text>RETRY</text></container>
+      <container class="btn" id="btn-menu"><text>MENU</text></container>
+    </container>
+  </container>
+</panel>
