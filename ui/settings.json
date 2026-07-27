@@ -1,0 +1,586 @@
+{
+  "element": {
+    "sourceTag": "panel",
+    "type": "custom",
+    "children": [
+      {
+        "sourceTag": "container",
+        "type": "custom",
+        "children": [
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "SETTINGS"
+            ],
+            "properties": {
+              "class": "title"
+            },
+            "dataUid": "uid-3"
+          },
+          {
+            "sourceTag": "container",
+            "type": "custom",
+            "children": [
+              {
+                "sourceTag": "container",
+                "type": "custom",
+                "children": [
+                  {
+                    "sourceTag": "text",
+                    "type": "custom",
+                    "children": [
+                      "SOUND"
+                    ],
+                    "properties": {},
+                    "dataUid": "uid-6"
+                  }
+                ],
+                "properties": {
+                  "class": "btn",
+                  "id": "btn-sound"
+                },
+                "dataUid": "uid-5"
+              },
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "ON"
+                ],
+                "properties": {
+                  "class": "status",
+                  "id": "sound-status"
+                },
+                "dataUid": "uid-7"
+              }
+            ],
+            "properties": {
+              "class": "row"
+            },
+            "dataUid": "uid-4"
+          },
+          {
+            "sourceTag": "container",
+            "type": "custom",
+            "children": [
+              {
+                "sourceTag": "container",
+                "type": "custom",
+                "children": [
+                  {
+                    "sourceTag": "text",
+                    "type": "custom",
+                    "children": [
+                      "MUSIC"
+                    ],
+                    "properties": {},
+                    "dataUid": "uid-10"
+                  }
+                ],
+                "properties": {
+                  "class": "btn",
+                  "id": "btn-music"
+                },
+                "dataUid": "uid-9"
+              },
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "ON"
+                ],
+                "properties": {
+                  "class": "status",
+                  "id": "music-status"
+                },
+                "dataUid": "uid-11"
+              }
+            ],
+            "properties": {
+              "class": "row"
+            },
+            "dataUid": "uid-8"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "DIFFICULTY"
+            ],
+            "properties": {
+              "class": "label"
+            },
+            "dataUid": "uid-12"
+          },
+          {
+            "sourceTag": "container",
+            "type": "custom",
+            "children": [
+              {
+                "sourceTag": "container",
+                "type": "custom",
+                "children": [
+                  {
+                    "sourceTag": "text",
+                    "type": "custom",
+                    "children": [
+                      "EASY"
+                    ],
+                    "properties": {},
+                    "dataUid": "uid-15"
+                  }
+                ],
+                "properties": {
+                  "class": "btn",
+                  "id": "btn-diff-easy"
+                },
+                "dataUid": "uid-14"
+              },
+              {
+                "sourceTag": "container",
+                "type": "custom",
+                "children": [
+                  {
+                    "sourceTag": "text",
+                    "type": "custom",
+                    "children": [
+                      "NORMAL"
+                    ],
+                    "properties": {},
+                    "dataUid": "uid-17"
+                  }
+                ],
+                "properties": {
+                  "class": "btn",
+                  "id": "btn-diff-normal"
+                },
+                "dataUid": "uid-16"
+              },
+              {
+                "sourceTag": "container",
+                "type": "custom",
+                "children": [
+                  {
+                    "sourceTag": "text",
+                    "type": "custom",
+                    "children": [
+                      "HARD"
+                    ],
+                    "properties": {},
+                    "dataUid": "uid-19"
+                  }
+                ],
+                "properties": {
+                  "class": "btn",
+                  "id": "btn-diff-hard"
+                },
+                "dataUid": "uid-18"
+              }
+            ],
+            "properties": {
+              "class": "row"
+            },
+            "dataUid": "uid-13"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "NORMAL"
+            ],
+            "properties": {
+              "class": "status",
+              "id": "diff-status"
+            },
+            "dataUid": "uid-20"
+          },
+          {
+            "sourceTag": "container",
+            "type": "custom",
+            "children": [
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "BACK"
+                ],
+                "properties": {},
+                "dataUid": "uid-22"
+              }
+            ],
+            "properties": {
+              "class": "back",
+              "id": "btn-back"
+            },
+            "dataUid": "uid-21"
+          }
+        ],
+        "properties": {
+          "class": "root"
+        },
+        "dataUid": "uid-2"
+      }
+    ],
+    "properties": {},
+    "dataUid": "uid-1"
+  },
+  "classes": {
+    "root": {
+      "content": {
+        "flexDirection": "column",
+        "alignItems": "center",
+        "justifyContent": "center",
+        "gap": "\"12\"",
+        "padding": "\"24\"",
+        "width": "\"420\""
+      }
+    },
+    "title": {
+      "content": {
+        "fontSize": "\"28\"",
+        "color": "#00ffff"
+      }
+    },
+    "label": {
+      "content": {
+        "fontSize": "\"14\"",
+        "color": "#88aaaa"
+      }
+    },
+    "status": {
+      "content": {
+        "fontSize": "\"16\"",
+        "color": "#44ff88"
+      }
+    },
+    "row": {
+      "content": {
+        "flexDirection": "row",
+        "gap": "\"8\"",
+        "alignItems": "center"
+      }
+    },
+    "btn": {
+      "content": {
+        "fontSize": "\"14\"",
+        "padding": "\"8\"",
+        "backgroundColor": "#003344",
+        "borderRadius": "\"4\"",
+        "width": "\"120\"",
+        "alignItems": "center",
+        "cursor": "pointer",
+        "hover": {
+          "backgroundColor": "#005566"
+        }
+      }
+    },
+    "back": {
+      "content": {
+        "fontSize": "\"16\"",
+        "padding": "\"10\"",
+        "backgroundColor": "#003344",
+        "borderRadius": "\"6\"",
+        "width": "\"160\"",
+        "alignItems": "center",
+        "cursor": "pointer",
+        "marginTop": "\"8\"",
+        "hover": {
+          "backgroundColor": "#005566"
+        }
+      }
+    }
+  },
+  "ranges": {
+    "uid-1": {
+      "start": {
+        "line": 0,
+        "column": 0
+      },
+      "end": {
+        "line": 31,
+        "column": 8
+      }
+    },
+    "root": {
+      "start": {
+        "line": 2,
+        "column": 4
+      },
+      "end": {
+        "line": 2,
+        "column": 9
+      }
+    },
+    "title": {
+      "start": {
+        "line": 3,
+        "column": 4
+      },
+      "end": {
+        "line": 3,
+        "column": 10
+      }
+    },
+    "label": {
+      "start": {
+        "line": 4,
+        "column": 4
+      },
+      "end": {
+        "line": 4,
+        "column": 10
+      }
+    },
+    "status": {
+      "start": {
+        "line": 5,
+        "column": 4
+      },
+      "end": {
+        "line": 5,
+        "column": 11
+      }
+    },
+    "row": {
+      "start": {
+        "line": 6,
+        "column": 4
+      },
+      "end": {
+        "line": 6,
+        "column": 8
+      }
+    },
+    "btn": {
+      "start": {
+        "line": 7,
+        "column": 4
+      },
+      "end": {
+        "line": 7,
+        "column": 8
+      }
+    },
+    "back": {
+      "start": {
+        "line": 9,
+        "column": 4
+      },
+      "end": {
+        "line": 9,
+        "column": 9
+      }
+    },
+    "uid-2": {
+      "start": {
+        "line": 12,
+        "column": 2
+      },
+      "end": {
+        "line": 30,
+        "column": 14
+      }
+    },
+    "uid-3": {
+      "start": {
+        "line": 13,
+        "column": 4
+      },
+      "end": {
+        "line": 13,
+        "column": 39
+      }
+    },
+    "uid-4": {
+      "start": {
+        "line": 14,
+        "column": 4
+      },
+      "end": {
+        "line": 17,
+        "column": 16
+      }
+    },
+    "uid-5": {
+      "start": {
+        "line": 15,
+        "column": 6
+      },
+      "end": {
+        "line": 15,
+        "column": 74
+      }
+    },
+    "uid-6": {
+      "start": {
+        "line": 15,
+        "column": 44
+      },
+      "end": {
+        "line": 15,
+        "column": 62
+      }
+    },
+    "uid-7": {
+      "start": {
+        "line": 16,
+        "column": 6
+      },
+      "end": {
+        "line": 16,
+        "column": 54
+      }
+    },
+    "uid-8": {
+      "start": {
+        "line": 18,
+        "column": 4
+      },
+      "end": {
+        "line": 21,
+        "column": 16
+      }
+    },
+    "uid-9": {
+      "start": {
+        "line": 19,
+        "column": 6
+      },
+      "end": {
+        "line": 19,
+        "column": 74
+      }
+    },
+    "uid-10": {
+      "start": {
+        "line": 19,
+        "column": 44
+      },
+      "end": {
+        "line": 19,
+        "column": 62
+      }
+    },
+    "uid-11": {
+      "start": {
+        "line": 20,
+        "column": 6
+      },
+      "end": {
+        "line": 20,
+        "column": 54
+      }
+    },
+    "uid-12": {
+      "start": {
+        "line": 22,
+        "column": 4
+      },
+      "end": {
+        "line": 22,
+        "column": 41
+      }
+    },
+    "uid-13": {
+      "start": {
+        "line": 23,
+        "column": 4
+      },
+      "end": {
+        "line": 27,
+        "column": 16
+      }
+    },
+    "uid-14": {
+      "start": {
+        "line": 24,
+        "column": 6
+      },
+      "end": {
+        "line": 24,
+        "column": 77
+      }
+    },
+    "uid-15": {
+      "start": {
+        "line": 24,
+        "column": 48
+      },
+      "end": {
+        "line": 24,
+        "column": 65
+      }
+    },
+    "uid-16": {
+      "start": {
+        "line": 25,
+        "column": 6
+      },
+      "end": {
+        "line": 25,
+        "column": 81
+      }
+    },
+    "uid-17": {
+      "start": {
+        "line": 25,
+        "column": 50
+      },
+      "end": {
+        "line": 25,
+        "column": 69
+      }
+    },
+    "uid-18": {
+      "start": {
+        "line": 26,
+        "column": 6
+      },
+      "end": {
+        "line": 26,
+        "column": 77
+      }
+    },
+    "uid-19": {
+      "start": {
+        "line": 26,
+        "column": 48
+      },
+      "end": {
+        "line": 26,
+        "column": 65
+      }
+    },
+    "uid-20": {
+      "start": {
+        "line": 28,
+        "column": 4
+      },
+      "end": {
+        "line": 28,
+        "column": 55
+      }
+    },
+    "uid-21": {
+      "start": {
+        "line": 29,
+        "column": 4
+      },
+      "end": {
+        "line": 29,
+        "column": 71
+      }
+    },
+    "uid-22": {
+      "start": {
+        "line": 29,
+        "column": 42
+      },
+      "end": {
+        "line": 29,
+        "column": 59
+      }
+    }
+  }
+}
